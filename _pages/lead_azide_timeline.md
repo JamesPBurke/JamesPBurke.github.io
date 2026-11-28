@@ -3,6 +3,7 @@ title: "Iowa Army Ammunition Plant: Lead Azide Timeline"
 permalink: /lead-azide-timeline/
 excerpt: "A sourced, phase-by-phase timeline of the decisions and missed warnings behind the November 25, 2026 lead azide detonation at the Iowa Army Ammunition Plant."
 author_profile: false
+classes: wide
 toc: true
 toc_label: "Timeline Phases"
 toc_icon: "stream"
