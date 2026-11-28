@@ -74,7 +74,7 @@ The *Washington Post* reports emails showing danger signs emerged months before 
 | Apr 28 | :warning: | Army EOD inspection: 58 of 68 drums deteriorated. | **C** |
 
 <div class="notice--danger" markdown="1">
-#### :boom: Key decision — May 2026
+### :boom: Key decision — May 2026
 
 The Army **cancels the MuniRem contract** and opts for open detonation instead of chemical neutralization.
 
@@ -116,7 +116,7 @@ The Army **cancels the MuniRem contract** and opts for open detonation instead o
 ## Phase 8: Detonation and aftermath
 
 <div class="notice--danger" markdown="1">
-#### :boom: Wednesday, November 25, 2026 — 9:00 AM CST (10:00 AM EST / 15:00 UTC)
+### :boom: Wednesday, November 25, 2026 — 9:00 AM CST (10:00 AM EST / 15:00 UTC)
 
 - **Place:** Iowa Army Ammunition Plant, near Middletown, Iowa (40.809 N, 91.269 W)
 - **Amount:** ~9,500 lb (4,300 kg), 68 drums of lead azide
